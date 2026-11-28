@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bennett Family Budget — November 2026</title>
+<meta name="description" content="The Bennett family's working household budget: dashboard, transactions, budgets, bills, savings goals, calculators and reports — all offline, all real figures.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">$</span>
+    <div>
+      <strong>Bennett Family Budget</strong>
+      <span class="brand-sub">Daniel &amp; Priya · Maya (7) &amp; Leo (4) · November 2026</span>
+    </div>
+  </div>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/calculators" data-route="calculators">Calculators</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="wrap foot">
+  <p><strong>Bennett Family Budget</strong> — a demo household budget that really works. All figures come from the family’s
+  61 November transactions; add, edit or delete one and every page updates. Data is stored only in this browser
+  (localStorage) — nothing is sent anywhere, because the site makes no network requests at all.</p>
+  <p>Income $7,420/mo · spent $5,501 · saved $1,150 · unallocated $769 · December bills $3,153.60 still to pay.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
